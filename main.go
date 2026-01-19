@@ -69,21 +69,7 @@ func Encode(data string) ([]string, []int) {
 	}
 	fmt.Println(string(result[len(result)-1].Dictionnaire))
 	fmt.Println(result)
-	// [len(result[len(result)-1].Dictionnaire)-1]
-	// if CheckIfContainsChar(result, result[len(result)-1].Dictionnaire[:len(result[len(result)-1].Dictionnaire)-1]) {
-	// 	enc1 := GetEncodage(result, result[len(result)-1].Dictionnaire[len(result[len(result)-1].Dictionnaire)-1:])
-	// 	enc2 := GetEncodage(result, result[len(result)-1].Dictionnaire[:len(result[len(result)-1].Dictionnaire)-1])
-	// 	result = append(result, EncodedChar{
-	// 		Encodage: enc1,
-	// 	})
-	// 	result = append(result, EncodedChar{
-	// 		Encodage: enc2,
-	// 	})
-	// } else {
-	// 	result = append(result, EncodedChar{
-	// 		Encodage: GetEncodage(result, result[len(result)-1].Dictionnaire[len(result[len(result)-1].Dictionnaire)-1:]),
-	// 	})
-	// }
+	
 	result = append(result, EncodedChar{
 		Encodage: GetEncodage(result, result[len(result)-1].Dictionnaire[len(result[len(result)-1].Dictionnaire)-1:]),
 	})
